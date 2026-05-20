@@ -1,0 +1,16 @@
+{
+  "Sidebar": {
+    "title": "LangTranslator",
+    "languages": {
+      "one": "Anglais",
+      "two": "Népalais",
+      "three": "Français"
+    }
+  },
+  "Mainpanel": {
+    "title": "Traducteur",
+    "placeholder": "Entrez le texte à traduire...",
+    "button": "Traduire",
+    "result": "La traduction apparaîtra ici..."
+  }
+}
